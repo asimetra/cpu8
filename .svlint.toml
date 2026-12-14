@@ -1,0 +1,9 @@
+# svlint config (used by svls in Zed).
+# Without this file svls enables every rule, including SystemVerilog-only
+# style rules that flag plain Verilog-2001 code (wire/reg, always @*, ...).
+# Syntax errors are still reported; enable individual rules below as needed.
+
+[option]
+
+[rules]
+keyword_forbidden_wire_reg = false
